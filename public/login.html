@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Se connecter - MOULDWA</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+  <div class="header">
+    <div class="logo">
+      <img src="images/logo.png" alt="Logo MOULDWA">
+      <span>MOULDWA</span>
+    </div>
+    <div class="header-right">
+      <span>Pas encore un compte ?</span>
+      <a class="header-button" href="signup.html">Créer un compte</a>
+    </div>
+  </div>
+
+  <div class="container">
+
+    <div class="left">
+      <h1>Bienvenue Sur MOULDWA</h1>
+      <p>Connectez-vous pour retrouver vos médicaments<br>ou gérer votre stock</p>
+    </div>
+
+    <div class="card">
+      <h2>Se connecter</h2>
+      <p class="subtitle">Accédez à votre espace MOULDWA</p>
+
+      <form>
+        <div class="field">
+          <img src="images/user.svg" alt="">
+          <input type="email" name="email" placeholder="Adresse e-mail" required>
+        </div>
+        <div class="field">
+          <img src="images/lock.png" alt="">
+          <input type="password" name="password" placeholder="Mot de passe" required>
+        </div>
+
+        <div class="options">
+          <label><input type="checkbox" name="remember"> Se souvenir de moi</label>
+          <a href="#">Mot de passe oublié ?</a>
+        </div>
+
+        <button class="main-button" type="submit">Se connecter</button>
+      </form>
+
+      <div class="separator">
+        <hr>
+        <span>ou</span>
+        <hr>
+      </div>
+
+      <button class="google-button" type="button">
+        <img src="images/google.png" alt="">
+        Continuer Avec Google
+      </button>
+
+      <p class="bottom-text">Vous n'avez pas de compte ? <a href="signup.html">Créer un compte</a></p>
+    </div>
+
+  </div>
+
+</body>
+</html>
