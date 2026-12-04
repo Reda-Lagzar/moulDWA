@@ -1,0 +1,1447 @@
+:root {
+  --inter-regular-font-family: "Inter", Helvetica, sans-serif;
+  --inter-regular-font-weight: 400;
+  --inter-regular-font-size: 16px;
+  --inter-regular-letter-spacing: 0px;
+  --inter-regular-line-height: 24px;
+  --inter-regular-font-style: normal;
+
+  --inter-semi-bold-font-family: "Inter", Helvetica, sans-serif;
+  --inter-semi-bold-font-weight: 600;
+  --inter-semi-bold-font-size: 14px;
+  --inter-semi-bold-letter-spacing: 0px;
+  --inter-semi-bold-line-height: 20px;
+  --inter-semi-bold-font-style: normal;
+
+  --inter-bold-font-family: "Inter", Helvetica, sans-serif;
+  --inter-bold-font-weight: 700;
+  --inter-bold-font-size: 28px;
+  --inter-bold-letter-spacing: 0px;
+  --inter-bold-line-height: 34px;
+  --inter-bold-font-style: normal;
+
+  --small-text-font-family: "Inter", Helvetica, sans-serif;
+  --small-text-font-weight: 400;
+  --small-text-font-size: 15px;
+  --small-text-letter-spacing: 0px;
+  --small-text-line-height: 22px;
+  --small-text-font-style: normal;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  background-color: #ffffff;
+  overflow-x: hidden;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.MOULDWA-accueil {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 100vh;
+  align-items: center;
+  background-color: #ffffff;
+}
+
+.MOULDWA-accueil,
+.MOULDWA-accueil * {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.MOULDWA-accueil .group {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  align-items: center;
+}
+
+.MOULDWA-accueil .navigation {
+  display: flex;
+  width: 100%;
+  height: 120px;
+  align-items: center;
+  justify-content: center;
+  gap: 115px;
+  padding: 20px 55px 20px 61px;
+  position: relative;
+  background-color: #1e293b;
+}
+
+.MOULDWA-accueil .marque {
+  display: flex;
+  width: 316px;
+  height: 42px;
+  align-items: center;
+  justify-content: center;
+  gap: 17px;
+  position: relative;
+  background-color: #0b2b3c;
+}
+
+.MOULDWA-accueil .background {
+  display: flex;
+  width: 62px;
+  height: 50px;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin-top: -4px;
+  margin-bottom: -4px;
+  background-color: #16805c;
+  border-radius: 10px;
+}
+
+.MOULDWA-accueil .SVG {
+  position: relative;
+  width: 52px;
+  height: 56px;
+  margin-top: -3px;
+  margin-bottom: -3px;
+}
+
+.MOULDWA-accueil .vector {
+  position: absolute;
+  width: 81.57%;
+  height: 81.40%;
+  top: 18.60%;
+  left: 18.43%;
+}
+
+.MOULDWA-accueil .text-wrapper {
+  position: relative;
+  width: fit-content;
+  font-family: "Inter", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 28px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 30.8px;
+  white-space: nowrap;
+}
+
+.MOULDWA-accueil .frame-wrapper {
+  display: flex;
+  width: 497px;
+  height: 42px;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  position: relative;
+  background-color: #1e293b;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.MOULDWA-accueil .frame {
+  display: flex;
+  width: 496px;
+  justify-content: center;
+  gap: 110px;
+  align-self: stretch;
+  align-items: center;
+  position: relative;
+}
+
+.MOULDWA-accueil .nav {
+  display: flex;
+  width: 254px;
+  height: 50px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 12px;
+  position: relative;
+  border-radius: 15px;
+}
+
+.MOULDWA-accueil .div {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  font-family: "Inter", Helvetica;
+  font-weight: 600;
+  color: #ffffff;
+  font-size: 13.5px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.MOULDWA-accueil .accueil-wrapper {
+  display: flex;
+  width: 175px;
+  height: 50px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 12px;
+  position: relative;
+  border-radius: 15px;
+}
+
+.MOULDWA-accueil .authentification {
+  display: flex;
+  width: 375px;
+  height: 63px;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 0px 0px 0px 180px;
+  position: relative;
+  opacity: 0.8;
+}
+
+.MOULDWA-accueil .connexion-wrapper {
+  display: inline-flex;
+  justify-content: center;
+  flex: 0 0 auto;
+  align-items: center;
+  position: relative;
+}
+
+.MOULDWA-accueil .connexion {
+  width: 120px;
+  justify-content: center;
+  gap: 30px;
+  padding: 14px 10px 14px 1px;
+  position: relative;
+  background-color: #1e293b;
+  border-radius: 9px;
+  border: 1px solid;
+  border-color: #0b2b3c;
+  display: flex;
+  align-items: center;
+}
+
+.MOULDWA-accueil .boutton {
+  display: flex;
+  width: 108px;
+  height: 32px;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 5px 7px 5px 0px;
+  position: relative;
+  background-color: #16805c;
+  border-radius: 9px;
+  border: 1px solid;
+  border-color: #0b2b3c;
+}
+
+.MOULDWA-accueil .div-wrapper {
+  position: relative;
+  width: 57px;
+  height: 18px;
+}
+
+.MOULDWA-accueil .text-wrapper-2 {
+  position: absolute;
+  width: 124.56%;
+  height: 88.89%;
+  top: 5.56%;
+  left: 0;
+  font-family: "Inter", Helvetica;
+  font-weight: 600;
+  color: #ffffff;
+  font-size: 13.5px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+}
+
+.MOULDWA-accueil .bienvenue {
+  display: flex;
+  width: 100%;
+  min-height: 535.45px;
+  align-items: center;
+  justify-content: center;
+  gap: 63px;
+  padding: 40px 46px 40px 64px;
+  position: relative;
+  background-color: #f8fafc;
+}
+
+.MOULDWA-accueil .trouver-ses-soins {
+  display: flex;
+  flex-direction: column;
+  width: 1330px;
+  max-width: 100%;
+  align-items: center;
+  gap: 32px;
+  position: relative;
+}
+
+.MOULDWA-accueil .repre-client {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 8px 14px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+  background-color: #ffffff;
+  border-radius: 999px;
+}
+
+.MOULDWA-accueil .icne {
+  position: relative;
+  width: 16px;
+  height: 16px;
+}
+
+.MOULDWA-accueil .img {
+  position: absolute;
+  width: 86.98%;
+  height: 86.98%;
+  top: 13.02%;
+  left: 13.02%;
+}
+
+.MOULDWA-accueil .p {
+  position: relative;
+  width: fit-content;
+  font-family: var(--inter-semi-bold-font-family);
+  font-weight: var(--inter-semi-bold-font-weight);
+  color: #16805c;
+  font-size: var(--inter-semi-bold-font-size);
+  letter-spacing: var(--inter-semi-bold-letter-spacing);
+  line-height: var(--inter-semi-bold-line-height);
+  font-style: var(--inter-semi-bold-font-style);
+}
+
+.MOULDWA-accueil .frame-2 {
+  display: flex;
+  gap: 10px;
+  align-self: stretch;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.MOULDWA-accueil .frame-3 {
+  display: flex;
+  width: 1330px;
+  max-width: 100%;
+  height: 259px;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  position: relative;
+  background-color: #ffffff;
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+.MOULDWA-accueil .img-wrapper {
+  position: relative;
+  flex: 1;
+  align-self: stretch;
+  flex-grow: 1;
+}
+
+.MOULDWA-accueil .images {
+  position: absolute;
+  top: 36px;
+  left: 88px;
+  width: 264px;
+  height: 189px;
+}
+
+.MOULDWA-accueil .votre-pharmacie-vos {
+  position: relative;
+  width: 440px;
+  font-family: "Inter", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 40px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 58px;
+}
+
+.MOULDWA-accueil .medicament {
+  position: absolute;
+  top: 36px;
+  left: 88px;
+  width: 264px;
+  height: 189px;
+  aspect-ratio: 1.4;
+}
+
+.MOULDWA-accueil .trouvez-une {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  height: 30px;
+  font-family: var(--small-text-font-family);
+  font-weight: var(--small-text-font-weight);
+  color: #475569;
+  font-size: var(--small-text-font-size);
+  text-align: center;
+  letter-spacing: var(--small-text-letter-spacing);
+  line-height: var(--small-text-line-height);
+  font-style: var(--small-text-font-style);
+}
+
+.MOULDWA-accueil .recherche-principale {
+  display: flex;
+  width: 670px;
+  max-width: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 14px;
+  position: relative;
+  flex: 0 0 auto;
+  background-color: #ffffff;
+  border-radius: 9px;
+  border: 1px solid;
+  border-color: #e2e8f0;
+}
+
+.MOULDWA-accueil .mdicament-ou {
+  display: flex;
+  flex-direction: column;
+  width: 240px;
+  align-items: flex-start;
+  gap: 6px;
+  position: relative;
+}
+
+.MOULDWA-accueil .text-wrapper-3 {
+  position: relative;
+  width: 141px;
+  font-family: var(--inter-semi-bold-font-family);
+  font-weight: var(--inter-semi-bold-font-weight);
+  color: #000000;
+  font-size: var(--inter-semi-bold-font-size);
+  letter-spacing: var(--inter-semi-bold-letter-spacing);
+  line-height: var(--inter-semi-bold-line-height);
+  font-style: var(--inter-semi-bold-font-style);
+}
+
+.MOULDWA-accueil .saisie-recherche {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 8px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.MOULDWA-accueil .icne-2 {
+  position: relative;
+  width: 18px;
+  height: 18px;
+}
+
+.MOULDWA-accueil .vector-2 {
+  position: absolute;
+  width: 90.97%;
+  height: 90.97%;
+  top: 9.03%;
+  left: 9.03%;
+}
+
+.MOULDWA-accueil .vector-3 {
+  position: absolute;
+  width: 33.08%;
+  height: 33.08%;
+  top: 66.92%;
+  left: 66.92%;
+}
+
+.MOULDWA-accueil .m-dicament-ou {
+  position: relative;
+  width: fit-content;
+  font-family: "Inter", Helvetica;
+  font-weight: 400;
+  color: #64748b;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 20.3px;
+  white-space: nowrap;
+}
+
+.MOULDWA-accueil .ville {
+  display: flex;
+  flex-direction: column;
+  width: 165px;
+  align-items: flex-start;
+  gap: 6px;
+  position: relative;
+}
+
+.MOULDWA-accueil .text-wrapper-4 {
+  position: relative;
+  width: fit-content;
+  font-family: var(--inter-semi-bold-font-family);
+  font-weight: var(--inter-semi-bold-font-weight);
+  color: #000000;
+  font-size: var(--inter-semi-bold-font-size);
+  letter-spacing: var(--inter-semi-bold-letter-spacing);
+  line-height: var(--inter-semi-bold-line-height);
+  font-style: var(--inter-semi-bold-font-style);
+}
+
+.MOULDWA-accueil .choisir-une-ville {
+  position: relative;
+  width: fit-content;
+  font-family: "Inter", Helvetica;
+  font-weight: 400;
+  color: #64748b;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 20.3px;
+  white-space: nowrap;
+}
+
+.MOULDWA-accueil .connexion-2 {
+  position: absolute;
+  width: 133.33%;
+  height: 88.89%;
+  top: 5.56%;
+  left: 0;
+  font-family: "Inter", Helvetica;
+  font-weight: 600;
+  color: #ffffff;
+  font-size: 13.5px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+}
+
+.MOULDWA-accueil .services {
+  display: flex;
+  flex-direction: column;
+  width: 1440px;
+  max-width: 100%;
+  align-items: center;
+  gap: 28px;
+  padding: 50px 64px 33px;
+  position: relative;
+  background-color: #ffffff;
+}
+
+.MOULDWA-accueil .services-client {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  justify-content: center;
+  gap: 28px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.MOULDWA-accueil .div-2 {
+  display: flex;
+  flex-direction: column;
+  width: 418px;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 28px;
+  position: relative;
+  background-color: #f8fafc;
+  border-radius: 9px;
+}
+
+.MOULDWA-accueil .icne-3 {
+  position: relative;
+  width: 28px;
+  height: 28px;
+}
+
+.MOULDWA-accueil .vector-4 {
+  position: absolute;
+  width: 89.93%;
+  height: 93.14%;
+  top: 6.86%;
+  left: 10.07%;
+}
+
+.MOULDWA-accueil .vector-5 {
+  position: absolute;
+  width: 64.93%;
+  height: 52.43%;
+  top: 47.57%;
+  left: 35.07%;
+}
+
+.MOULDWA-accueil .text-wrapper-5 {
+  position: relative;
+  width: fit-content;
+  font-family: "Inter", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 17px;
+  letter-spacing: 0.4px;
+  line-height: 18.7px;
+  white-space: nowrap;
+}
+
+.MOULDWA-accueil .text-wrapper-6 {
+  position: relative;
+  width: 360px;
+  font-family: "Inter", Helvetica;
+  font-weight: 400;
+  color: #475569;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 20.3px;
+}
+
+.MOULDWA-accueil .vector-6 {
+  position: absolute;
+  width: 93.91%;
+  height: 90.20%;
+  top: 9.80%;
+  left: 6.09%;
+}
+
+.MOULDWA-accueil .vector-7 {
+  position: absolute;
+  width: 66.14%;
+  height: 64.99%;
+  top: 35.01%;
+  left: 33.86%;
+}
+
+.MOULDWA-accueil .vector-8 {
+  position: absolute;
+  width: 85.86%;
+  height: 40.03%;
+  top: 59.97%;
+  left: 14.14%;
+}
+
+.MOULDWA-accueil .vector-9 {
+  position: absolute;
+  width: 69.20%;
+  height: 90.03%;
+  top: 9.97%;
+  left: 30.80%;
+}
+
+.MOULDWA-accueil .espace-personnel {
+  display: flex;
+  width: 1440px;
+  max-width: 100%;
+  align-items: center;
+  justify-content: center;
+  padding: 50px 64px;
+  position: relative;
+  background-color: #ffffff;
+}
+
+.MOULDWA-accueil .invitation-espace {
+  display: flex;
+  flex-direction: column;
+  width: 846px;
+  max-width: 100%;
+  align-items: center;
+  gap: 14px;
+  position: relative;
+}
+
+.MOULDWA-accueil .text-wrapper-7 {
+  position: relative;
+  width: 586px;
+  max-width: 100%;
+  font-family: var(--inter-bold-font-family);
+  font-weight: var(--inter-bold-font-weight);
+  color: #000000;
+  font-size: var(--inter-bold-font-size);
+  text-align: center;
+  letter-spacing: var(--inter-bold-letter-spacing);
+  line-height: var(--inter-bold-line-height);
+  font-style: var(--inter-bold-font-style);
+}
+
+.MOULDWA-accueil .retrouvez-votre {
+  position: relative;
+  width: 586px;
+  max-width: 100%;
+  font-family: var(--inter-regular-font-family);
+  font-weight: var(--inter-regular-font-weight);
+  color: #475569;
+  font-size: var(--inter-regular-font-size);
+  text-align: center;
+  letter-spacing: var(--inter-regular-letter-spacing);
+  line-height: var(--inter-regular-line-height);
+  font-style: var(--inter-regular-font-style);
+}
+
+.MOULDWA-accueil .comment-a-marche {
+  display: flex;
+  flex-direction: column;
+  width: 1440px;
+  max-width: 100%;
+  align-items: center;
+  gap: 29px;
+  padding: 20px 64px 50px;
+  position: relative;
+  background-color: #ffffff;
+}
+
+.MOULDWA-accueil .votre-parcours-sant {
+  position: relative;
+  width: 100%;
+  font-family: var(--inter-bold-font-family);
+  font-weight: var(--inter-bold-font-weight);
+  color: #000000;
+  font-size: var(--inter-bold-font-size);
+  text-align: center;
+  letter-spacing: var(--inter-bold-letter-spacing);
+  line-height: var(--inter-bold-line-height);
+  font-style: var(--inter-bold-font-style);
+}
+
+.MOULDWA-accueil .les-tapes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 28px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.MOULDWA-accueil .div-3 {
+  display: flex;
+  flex-direction: column;
+  width: 418px;
+  align-items: flex-start;
+  gap: 14px;
+  position: relative;
+}
+
+.MOULDWA-accueil .text-wrapper-8 {
+  position: relative;
+  width: fit-content;
+  font-family: "Inter", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 28px;
+  letter-spacing: 0;
+  line-height: 30.8px;
+  white-space: nowrap;
+}
+
+.MOULDWA-accueil .text-wrapper-9 {
+  position: relative;
+  width: 390px;
+  font-family: "Inter", Helvetica;
+  font-weight: 400;
+  color: #475569;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 20.3px;
+}
+
+.MOULDWA-accueil .pied-de-page {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 90px;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px 64px 33px;
+  margin-top: auto;
+  position: relative;
+  background-color: #0b2b3c;
+}
+
+.MOULDWA-accueil .element-mouldwa-les {
+  position: relative;
+  width: fit-content;
+  font-family: "Inter", Helvetica;
+  font-weight: 600;
+  color: #ffffff;
+  font-size: 13.5px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+/* Interactive Search Input & City Select inside .recherche-principale */
+.search-input {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  color: #0b2b3c;
+  width: 210px;
+}
+
+.search-input::placeholder {
+  color: #64748b;
+}
+
+.ville-select {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  color: #64748b;
+  cursor: pointer;
+  width: 100%;
+}
+
+.ville-select:focus,
+.ville-select:not([value=""]) {
+  color: #0b2b3c;
+}
+
+.garde-checkbox {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #0b2b3c;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.garde-checkbox input[type="checkbox"] {
+  accent-color: #16805c;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+/* resultats */
+.search-page-main {
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 28px 32px 56px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.breadcrumb-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #64748b;
+}
+
+.breadcrumb-nav a {
+  color: #64748b;
+  text-decoration: none;
+}
+
+.breadcrumb-nav a:hover {
+  color: #0b2b3c;
+}
+
+.breadcrumb-nav .current {
+  color: #0b2b3c;
+  font-weight: 500;
+}
+
+.search-page-header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 6px 0 4px;
+}
+
+.search-page-header h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #0b2b3c;
+  letter-spacing: -0.02em;
+}
+
+.search-page-header p {
+  font-size: 14.5px;
+  color: #64748b;
+}
+
+/* Multi-Filter Box */
+.filter-panel {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 20px 24px;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.03);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.filter-row-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.filter-input-box {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 44px;
+  padding: 0 14px;
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+}
+
+.filter-input-box svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.filter-input-box input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  color: #0b2b3c;
+}
+
+.filter-city-box {
+  width: 220px;
+  height: 44px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 0 12px;
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;
+}
+
+.filter-city-box select {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  color: #334155;
+  cursor: pointer;
+}
+
+.btn-rechercher {
+  height: 44px;
+  padding: 0 22px;
+  background-color: #16805c;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+}
+
+.btn-reinitialiser {
+  height: 44px;
+  padding: 0 18px;
+  background-color: #ffffff;
+  color: #475569;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+}
+
+.btn-reinitialiser:hover {
+  background-color: #f8fafc;
+  color: #0b2b3c;
+}
+
+.filter-row-bottom {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.filter-select-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.filter-select-group label {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.filter-select-group select {
+  height: 40px;
+  padding: 0 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background-color: #f8fafc;
+  font-size: 13.5px;
+  color: #334155;
+  outline: none;
+  cursor: pointer;
+}
+
+.filter-select-group select:focus {
+  border-color: #16805c;
+  background-color: #ffffff;
+}
+
+/* 2-Column Pharmacy Cards Grid */
+.pharmacy-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.pharmacy-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.pcard-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.pcard-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.pcard-icon-box {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background-color: #e9f5ef;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.pcard-icon-box svg {
+  width: 20px;
+  height: 20px;
+}
+
+.pcard-pharm-name {
+  font-size: 17px;
+  line-height: 18.7px;
+  font-weight: 700;
+  color: #16805c;
+}
+
+.pcard-pharm-city {
+  font-size: 13px;
+  font-weight: 400;
+  color: #64748b;
+  margin-top: 4px;
+}
+
+.pill-status {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.pill-ouverte {
+  background-color: #e9f5ef;
+  color: #16805c;
+}
+
+.pill-garde {
+  background-color: #fef3c7;
+  color: #b45309;
+}
+
+/* Inner Soft-Mint Medication Block */
+.pcard-med-box {
+  background-color: #e9f5ef;
+  border-radius: 10px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.pcard-med-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.pcard-med-name {
+  font-size: 17px;
+  line-height: 18.7px;
+  font-weight: 700;
+  color: #334155;
+}
+
+.med-avail {
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+.status-dispo {
+  color: #16805c;
+}
+
+.status-faible {
+  color: #d97706;
+}
+
+.status-rupture {
+  color: #dc2626;
+}
+
+.pcard-med-meta {
+  font-size: 13.5px;
+  font-weight: 400;
+  color: #64748b;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.pcard-med-specs {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #0b2b3c;
+  font-weight: 400;
+}
+
+.pcard-price-strip {
+  background-color: #ffffff;
+  border-radius: 4px;
+  padding: 6px 12px;
+  text-align: center;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #0b2b3c;
+}
+
+.btn-med-desc {
+  width: 100%;
+  height: 38px;
+  background-color: #16805c;
+  color: #ffffff;
+  border: none;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.pcard-desc-drawer {
+  background-color: #ffffff;
+  border-radius: 7px;
+  padding: 10px 12px;
+  font-size: 12.5px;
+  color: #334155;
+  line-height: 1.45;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.pcard-desc-drawer[hidden] {
+  display: none;
+}
+
+.rx-warning {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #b45309;
+}
+
+/* Pharmacist & Phone Contact Block */
+.pcard-contact {
+  background-color: #f8fafc;
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-size: 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.contact-pharmacien {
+  color: #64748b;
+  font-weight: 400;
+}
+
+.contact-tel {
+  color: #0b2b3c;
+  font-weight: 500;
+}
+
+.btn-voir-fiche {
+  width: 100%;
+  height: 40px;
+  background-color: #16805c;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Pagination Bar */
+.pagination-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 8px;
+  font-size: 13.5px;
+  color: #64748b;
+}
+
+.pagination-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.page-btn,
+.page-num {
+  height: 36px;
+  padding: 0 14px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  background-color: #ffffff;
+  color: #334155;
+  font-size: 13.5px;
+  font-weight: 500;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.page-num {
+  width: 36px;
+  padding: 0;
+}
+
+.page-num.active {
+  background-color: #16805c;
+  border-color: #16805c;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.page-btn.disabled {
+  opacity: 0.45;
+  pointer-events: none;
+}
+
+/* Bottom Amber Advisory Box */
+.advisory-banner {
+  background-color: #fffbeb;
+  border: 1px solid #fde68a;
+  border-radius: 12px;
+  padding: 16px 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.advisory-icon svg {
+  width: 20px;
+  height: 20px;
+  margin-top: 2px;
+}
+
+.advisory-banner strong {
+  display: block;
+  font-size: 14px;
+  color: #92400e;
+  margin-bottom: 3px;
+}
+
+.advisory-banner p {
+  font-size: 13px;
+  color: #b45309;
+  line-height: 1.4;
+}
+
+/* Empty State */
+.empty-results-box {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 44px 24px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Fiche Modal */
+.fiche-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(15, 23, 42, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 1000;
+}
+
+.fiche-modal-backdrop[hidden] {
+  display: none;
+}
+
+.fiche-modal-card {
+  width: 100%;
+  max-width: 460px;
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 20px 35px rgba(15, 23, 42, 0.2);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.fiche-modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.fiche-modal-header h3 {
+  font-size: 18px;
+  color: #16805c;
+}
+
+.modal-close-btn {
+  background: none;
+  border: none;
+  font-size: 18px;
+  color: #64748b;
+  cursor: pointer;
+}
+
+.fiche-modal-body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+  color: #334155;
+}
+
+.modal-sep {
+  border: none;
+  border-top: 1px solid #e2e8f0;
+  margin: 6px 0;
+}
+
+/* Smooth Hover Transitions for Navbar & Green Buttons */
+.MOULDWA-accueil .nav,
+.MOULDWA-accueil .accueil-wrapper,
+.MOULDWA-accueil .nav .div,
+.MOULDWA-accueil .accueil-wrapper .div,
+.MOULDWA-accueil .boutton,
+.MOULDWA-accueil .boutton .text-wrapper-2,
+.MOULDWA-accueil .boutton .connexion-2,
+.btn-rechercher,
+.btn-med-desc,
+.btn-voir-fiche {
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+/* Navbar Links Hover ("Accueil" & "Espace pharmacien") */
+.MOULDWA-accueil .nav:hover,
+.MOULDWA-accueil .accueil-wrapper:hover {
+  background-color: #ffffff;
+}
+
+.MOULDWA-accueil .nav:hover .div,
+.MOULDWA-accueil .accueil-wrapper:hover .div {
+  color: #16866a;
+}
+
+/* All Green Buttons Hover ("Connexion", "Rechercher", "Voir description", "Voir fiche") */
+.MOULDWA-accueil .boutton:hover,
+.btn-rechercher:hover,
+.btn-med-desc:hover,
+.btn-voir-fiche:hover {
+  background-color: #a8ddbb;
+  color: #16866a;
+}
+
+/* Ensure nested text spans inside .boutton also switch to #16866a */
+.MOULDWA-accueil .boutton:hover .text-wrapper-2,
+.MOULDWA-accueil .boutton:hover .connexion-2 {
+  color: #16866a;
+}
+
+@media (max-width: 860px) {
+  .pharmacy-cards-grid,
+  .filter-row-bottom {
+    grid-template-columns: 1fr;
+  }
+  .filter-row-top {
+    flex-wrap: wrap;
+  }
+  .filter-city-box {
+    width: 100%;
+  }
+}
