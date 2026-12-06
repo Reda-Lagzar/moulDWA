@@ -1,4 +1,4 @@
-/* ===== Configuration : adapter ces 2 chemins à votre projet ===== */
+/* ===== Configuration ===== */
 const API_URL = "api/medicaments.php";
 const IMG_URL = "uploads/medicaments/";
 
@@ -33,7 +33,6 @@ if ($("tbody")) {
     $("sTotal").textContent = all.length;
     $("sOrd").textContent = all.filter(m => Number(m.ordonnance) === 1).length;
     $("sCat").textContent = new Set(all.map(m => m.categorie)).size;
-    window._total = all.length;
   }
 
   async function render() {
@@ -49,7 +48,7 @@ if ($("tbody")) {
         <td><b>${Number(m.prix).toFixed(2)} DH</b></td>
         <td><span class="badge-m ${Number(m.ordonnance) === 1 ? "b-oui" : "b-non"}">${Number(m.ordonnance) === 1 ? "Sur ordonnance" : "Libre"}</span></td>
         <td class="text-end text-nowrap">
-          <a class="act edit" title="Modifier" href="formulaire.html?id=${m.id_medicament}"><i class="bi bi-pencil"></i></a>
+          <a class="act edit" title="Modifier" href="medicament_form.html?id=${m.id_medicament}"><i class="bi bi-pencil"></i></a>
           <button class="act del" title="Supprimer" onclick="askDel(${m.id_medicament}, '${esc(m.nom).replace(/'/g, "\\'")}')"><i class="bi bi-trash"></i></button></td>
       </tr>`).join("");
     $("empty").classList.toggle("d-none", list.length > 0);

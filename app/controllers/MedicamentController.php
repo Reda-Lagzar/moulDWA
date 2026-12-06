@@ -13,7 +13,7 @@ class MedicamentController
     public function __construct(PDO $pdo)
     {
         $this->model = new Medicament($pdo);
-        $this->dossierImages = __DIR__ . '/../uploads/medicaments/';
+        $this->dossierImages = __DIR__ . '/../../public/uploads/medicaments/';
     }
 
     /** GET : ?q=&categorie=&ordonnance=0|1 */
