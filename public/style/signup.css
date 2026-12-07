@@ -35,6 +35,14 @@ a {
   color: #0f1b2d;
 }
 
+.logo-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #0f1b2d;
+  text-decoration: none;
+}
+
 .logo img {
   width: 28px;
 }
@@ -141,7 +149,7 @@ button {
   width: 568px;
   margin-top: 76px;
   padding: 24px 0 0 45px;
-  background-image: url("images/signup-bg.svg");
+  background-image: url("../images/signup-bg.svg");
 }
 
 .left h1 {

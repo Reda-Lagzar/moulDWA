@@ -5,14 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Se connecter - MOULDWA</title>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
-  <link rel="stylesheet" href="login.css">
+  <link rel="stylesheet" href="../public/style/login.css">
 </head>
 <body>
 
   <div class="header">
     <div class="logo">
-      <img src="images/logo.png" alt="Logo MOULDWA">
-      <span>MOULDWA</span>
+      <a class="logo-nav" href="../index.php">
+        <img src="images/logo.png" alt="Logo MOULDWA">
+        <span>MOULDWA</span>
+      </a>
     </div>
     <div class="header-right">
       <span>Pas encore un compte ?</span>
@@ -43,27 +45,17 @@
 
         <div class="options">
           <label><input type="checkbox" name="remember"> Se souvenir de moi</label>
-          <a href="#">Mot de passe oublié ?</a>
         </div>
 
         <button class="main-button" type="submit">Se connecter</button>
       </form>
 
-      <div class="separator">
-        <hr>
-        <span>ou</span>
-        <hr>
-      </div>
-
-      <button class="google-button" type="button">
-        <img src="images/google.png" alt="">
-        Continuer Avec Google
-      </button>
-
-      <p class="bottom-text">Vous n'avez pas de compte ? <a href="signup.html">Créer un compte</a></p>
+      
+      <p class="bottom-text" style="margin-top: 20px;">Vous n'avez pas de compte ? <a style="color: #07996b;" href="signup.html">Créer un compte</a></p>
     </div>
 
   </div>
 
 </body>
 </html>
+<script src="../public/js/login.js"></script>

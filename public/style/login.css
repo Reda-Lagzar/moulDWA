@@ -11,9 +11,6 @@ body {
   color: black;
 }
 
-a {
-  color: #07996b;
-}
 
 /* Header */
 .header {
@@ -33,6 +30,13 @@ a {
   font-size: 21px;
   font-weight: 700;
   color: #0f1b2d;
+}
+.logo-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #0f1b2d;
+  text-decoration: none;
 }
 
 .logo img {
@@ -142,7 +146,7 @@ button {
   margin-top: 79px;
   padding-top: 28px;
   padding-right: 40px;
-  background-image: url("images/login-bg.svg");
+  background-image: url("../images/login-bg.svg");
   text-align: center;
 }
 
@@ -157,7 +161,7 @@ button {
 }
 
 .card {
-  min-height: 483px;
+  min-height: 420px;
   margin: 83px 0 0 -5px;
   padding: 17px 64px 20px;
 }
