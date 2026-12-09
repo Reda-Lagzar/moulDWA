@@ -1,61 +1,35 @@
 <!DOCTYPE html>
 <html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Se connecter - MOULDWA</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="style/login.css">
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mouldwa – Connexion</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style/login.css">
+  </head>
 
-  <div class="header">
-    <div class="logo">
-      <a class="logo-nav" href="../index.php">
-        <img src="images/logo.png" alt="Logo MOULDWA">
-        <span>MOULDWA</span>
+  <body>
+    <main class="login-card">
+      <a class="brand" href="login.html">
+        <span class="brand-icon" aria-hidden="true">+</span>
+        <span><strong>MOULDWA</strong><small>Espace de gestion</small></span>
       </a>
-    </div>
-    <div class="header-right">
-      <span>Pas encore un compte ?</span>
-      <a class="header-button" href="signup.html">Créer un compte</a>
-    </div>
-  </div>
+      <h1>Connexion</h1>
+      <p class="intro">Connectez-vous à votre espace de gestion.</p>
 
-  <div class="container">
+      <form id="loginForm" novalidate>
+        <label for="email">Adresse e-mail</label>
+        <input id="email" name="email" type="email" autocomplete="username" required>
 
-    <div class="left">
-      <h1>Bienvenue Sur MOULDWA</h1>
-      <p>Connectez-vous pour retrouver vos médicaments<br>ou gérer votre stock</p>
-    </div>
+        <label for="password">Mot de passe</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required>
 
-    <div class="card">
-      <h2>Se connecter</h2>
-      <p class="subtitle">Accédez à votre espace MOULDWA</p>
-
-      <form>
-        <div class="field">
-          <img src="images/user.svg" alt="">
-          <input type="email" name="email" placeholder="Adresse e-mail" required>
-        </div>
-        <div class="field">
-          <img src="images/lock.png" alt="">
-          <input type="password" name="password" placeholder="Mot de passe" required>
-        </div>
-
-        <div class="options">
-          <label><input type="checkbox" name="remember"> Se souvenir de moi</label>
-        </div>
-
-        <button class="main-button" type="submit">Se connecter</button>
+        <p class="error" id="loginError" role="alert"></p>
+        <button type="submit">Se connecter</button>
       </form>
-
-      
-      <p class="bottom-text" style="margin-top: 20px;">Vous n'avez pas de compte ? <a style="color: #07996b;" href="signup.html">Créer un compte</a></p>
-    </div>
-
-  </div>
-
-</body>
-<script src="js/login.js"></script>
+    </main>
+    
+    <script src="js/api.js"></script>
+    <script src="js/login.js"></script>
+  </body>
 </html>

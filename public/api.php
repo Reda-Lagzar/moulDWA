@@ -1,53 +1,73 @@
 <?php
-// Point d'entrée unique : api.php?page=<nom>&action=<nom>
-// Exemple : api.php?page=auth&action=login  ->  AuthController::login()
-session_start();
-mysqli_report(MYSQLI_REPORT_ERROR | MYSQLI_REPORT_STRICT);
+declare(strict_types=1);
 
-function repondre($data, $code)
+require_once __DIR__ . '/../app/controllers/AuthController.php';
+require_once __DIR__ . '/../app/controllers/DashboardController.php';
+require_once __DIR__ . '/../app/controllers/ProfilController.php';
+
+header('Content-Type: application/json; charset=utf-8');
+
+function api_repondre(array $donnees, int $statut): never
 {
-    http_response_code($code);
-    header('Content-Type: application/json; charset=utf-8');
-    echo json_encode($data, JSON_UNESCAPED_UNICODE);
+    http_response_code($statut);
+    echo json_encode(
+        $donnees,
+        JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_THROW_ON_ERROR
+    );
     exit;
 }
 
-$racine = __DIR__ . '/..';
-if (!file_exists("$racine/config/config.php")) {
-    repondre(['erreur' => 'Fichier config/config.php manquant : copiez config.example.php.'], 500);
-}
-$config = require "$racine/config/config.php";
+$routes = [
+    'auth' => [
+        'utilisateurConnecte' => [AuthController::class, 'utilisateurConnecte'],
+        'login' => [AuthController::class, 'login'],
+        'logout' => [AuthController::class, 'logout'],
+    ],
+    'dashboard' => [
+        'statistiques' => [DashboardController::class, 'statistiques'],
+        'repartition' => [DashboardController::class, 'repartition'],
+        'alertes' => [DashboardController::class, 'alertes'],
+        'dernieresMisesAJour' => [DashboardController::class, 'dernieresMisesAJour'],
+        'rechercheRapide' => [DashboardController::class, 'rechercheRapide'],
+    ],
+    'profil' => [
+        'get' => [ProfilController::class, 'get'],
+        'modifier' => [ProfilController::class, 'modifier'],
+        'changerMotDePasse' => [ProfilController::class, 'changerMotDePasse'],
+    ],
+];
 
-require "$racine/app/core/Model.php";
-require "$racine/app/core/Auth.php";
-require "$racine/app/core/Controller.php";
-
-$page   = $_GET['page']   ?? '';
+$page = $_GET['page'] ?? '';
 $action = $_GET['action'] ?? '';
+$route = $routes[$page][$action] ?? null;
 
-// Seules les lettres sont acceptées (évite d'inclure un fichier quelconque)
-if (!preg_match('/^[a-zA-Z]+$/', $page) || !preg_match('/^[a-zA-Z]+$/', $action)) {
-    repondre(['erreur' => 'Requête invalide.'], 400);
+if ($route === null) {
+    api_repondre([
+        'ok' => false,
+        'erreur' => 'Page ou action inconnue.',
+    ], 404);
 }
 
-$classe  = ucfirst($page) . 'Controller';
-$fichier = "$racine/app/controllers/$classe.php";
-if (!file_exists($fichier)) {
-    repondre(['erreur' => 'Page introuvable.'], 404);
-}
-require $fichier;
-
-$controleur = new $classe();
-if (!is_callable([$controleur, $action])) {
-    repondre(['erreur' => 'Action introuvable.'], 404);
-}
+[$classe, $methode] = $route;
 
 try {
-    $controleur->$action();
-} catch (Throwable $e) {
-    $rep = ['erreur' => 'Erreur serveur.'];
-    if (!empty($config['debug'])) {
-        $rep['detail'] = $e->getMessage();
-    }
-    repondre($rep, 500);
+    (new $classe())->$methode();
+} catch (mysqli_sql_exception $e) {
+    error_log($e->getMessage());
+    api_repondre([
+        'ok' => false,
+        'erreur' => 'Erreur de base de données. Vérifiez sa configuration.',
+    ], 500);
+} catch (RuntimeException $e) {
+    error_log($e->getMessage());
+    api_repondre([
+        'ok' => false,
+        'erreur' => 'Configuration serveur incomplète.',
+    ], 500);
+} catch (JsonException $e) {
+    error_log($e->getMessage());
+    api_repondre([
+        'ok' => false,
+        'erreur' => 'Impossible de générer la réponse JSON.',
+    ], 500);
 }
