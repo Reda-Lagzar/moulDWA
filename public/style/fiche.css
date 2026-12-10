@@ -1,9 +1,21 @@
+
+/* =========================
+   1. GLOBAL
+========================= */
+
 body {
     margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
     font-family: Arial, sans-serif;
     background: #F7F9FA;
     color: #14293D;
 }
+
+/* =========================
+   2. NAVIGATION
+========================= */
 
 nav {
     background: #1F293B;
@@ -17,20 +29,68 @@ nav {
 nav a {
     color: white;
     text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 15px;
+    transition: all 0.3s ease;
 }
+
+/* Hover navigation */
+
+nav a:hover {
+    background: white;
+    color: #12805C;
+}
+
+/* =========================
+   3. LOGO
+========================= */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    background: #0B2A3C;
+    padding: 0 25px;
+    height: 50px;
+}
+
+.logo span {
+    background: #12805C;
+    width: 62px;
+    height: 55px;
+    border-radius: 10px;
+    font-size: 42px;
+    text-align: center;
+    line-height: 50px;
+}
+
+/* =========================
+   4. BUTTONS
+========================= */
 
 .btn {
     background: #12805C;
     color: white;
-    border: none;
-    border-radius: 8px;
+    border: 1px solid #12805C;
+    border-radius: 15px;
     padding: 10px 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
 }
 
-.contenu {
-    width: 80%;
-    margin: 20px auto;
-    min-height: 600px;
+/* Hover buttons */
+
+.btn:hover,
+button:hover,
+input[type="submit"]:hover {
+    background: white;
+    color: #12805C;
+    border: 1px solid #12805C;
+    cursor: pointer;
+}
+
+.boutons {
+    text-align: right;
 }
 
 .retour {
@@ -42,6 +102,41 @@ nav a {
     margin-right: 10px;
     color: #12805C;
     text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.retour:hover {
+    background: #12805C;
+    color: white;
+}
+
+/* =========================
+   5. MAIN CONTENT
+========================= */
+
+.contenu {
+    box-sizing: border-box;
+    width: 80%;
+    min-height: 0;
+    margin: 20px auto;
+    zoom: 1.35;
+}
+
+.titre {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* =========================
+   6. CARDS
+========================= */
+
+.carte {
+    background: white;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    padding: 25px;
 }
 
 .ligne {
@@ -54,19 +149,35 @@ nav a {
     flex: 1;
 }
 
-.carte {
-    background: white;
-    border: 1px solid #E2E8F0;
-    border-radius: 12px;
-    padding: 25px;
+.ligne .carte p,
+.gris {
+    color: #64748B;
 }
 
-.ouverte {
+.deux {
+    display: flex;
+    gap: 20px;
+}
+
+.deux > div {
+    flex: 1;
+}
+
+/* =========================
+   7. BADGES & STATUS
+========================= */
+
+.ouverte,
+.badge {
     background: #E3F5EC;
     color: #12805C;
     padding: 5px 10px;
     border-radius: 20px;
 }
+
+/* =========================
+   8. MAP
+========================= */
 
 .map {
     background: #E3F5EC;
@@ -76,6 +187,10 @@ nav a {
     border-radius: 8px;
 }
 
+/* =========================
+   9. ALERTS & MESSAGES
+========================= */
+
 .alerte {
     background: #FDF3E3;
     border-radius: 8px;
@@ -83,10 +198,32 @@ nav a {
     margin-top: 40px;
 }
 
+.message {
+    margin: 10px 0;
+}
+
+.succes {
+    color: #12805C;
+}
+
+.erreur {
+    color: #C0392B;
+}
+
+/* =========================
+   10. FORMS
+========================= */
+
 .formulaire {
     width: 600px;
-    margin: 30px auto;
+    margin: auto;
     text-align: center;
+    zoom: 1.35;
+}
+
+.formulaire > p {
+    color: #64748B;
+    margin-top: -10px;
 }
 
 .formulaire form {
@@ -98,7 +235,10 @@ label {
     margin-bottom: 5px;
 }
 
-input[type=text], input[type=email], select {
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select {
     width: 100%;
     box-sizing: border-box;
     padding: 10px;
@@ -107,29 +247,36 @@ input[type=text], input[type=email], select {
     border-radius: 8px;
 }
 
+/* =========================
+   11. FOOTER
+========================= */
+
 footer {
     background: #0B2A3C;
     color: white;
     text-align: center;
     padding: 30px;
+    margin-top: auto;
+}
+/* Messages du formulaire (erreur / succès) */
+.formulaire > p.message:empty { display: none; }
+
+.formulaire > p.message.erreur {
+    background: #FDE8E8;
+    color: #C0392B;
+    border: 1px solid #F5C2C2;
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin: 0 0 15px 0;
+    text-align: left;
 }
 
-.logo { display: flex; align-items: center; gap: 17px; background: #0B2A3C; padding: 0 25px; height: 50px; }
-.logo span { background: #12805C; width: 62px; height: 55px; border-radius: 10px; font-size: 42px; text-align: center; line-height: 50px; }
-body { min-height: 100vh; display: flex; flex-direction: column; }
-footer { margin-top: auto; }
-.contenu { box-sizing: border-box; min-height: 0; margin: 20px auto; }
-.titre { display: flex; align-items: center; gap: 20px; }
-.badge { background: #E3F5EC; color: #12805C; padding: 5px 10px; border-radius: 20px; }
-.ligne .carte p, .gris { color: #64748B; }
-.deux { display: flex; gap: 20px; }
-.deux > div { flex: 1; }
-.boutons { text-align: right; }
-input[type=password] { width: 100%; box-sizing: border-box; padding: 10px; margin-bottom: 15px; border: 1px solid #CBD5E1; border-radius: 8px; }
-.succes { color: #12805C; }
-.erreur { color: #C0392B; }
-
-.formulaire { zoom: 1.35; margin: auto; }
-.contenu { zoom: 1.35; width: 80%; }
-.formulaire > p { color: #64748B; margin-top: -10px; }
-.message { margin: 10px 0; }
+.formulaire > p.message.succes {
+    background: #E3F5EC;
+    color: #12805C;
+    border: 1px solid #BFE3D2;
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin: 0 0 15px 0;
+    text-align: left;
+}
