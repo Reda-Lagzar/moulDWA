@@ -1445,3 +1445,41 @@ body {
     width: 100%;
   }
 }
+
+.MOULDWA-accueil .navigation {
+    justify-content: space-between;
+    gap: 24px;
+    padding: 20px 55px;
+}
+
+.MOULDWA-accueil .marque {
+    flex: 0 0 316px;
+}
+
+.MOULDWA-accueil .frame-wrapper {
+    flex: 1;
+    width: auto;
+    max-width: 650px;
+    overflow: visible;
+}
+
+.MOULDWA-accueil .frame {
+    width: 100%;
+    gap: 8px;
+    justify-content: space-around;
+}
+
+.MOULDWA-accueil .nav,
+.MOULDWA-accueil .accueil-wrapper {
+    width: auto;
+    flex: 1;
+    min-width: 0;
+    padding: 14px 8px;
+}
+
+.MOULDWA-accueil .authentification {
+    flex: 0 0 120px;
+    width: 120px;
+    padding: 0;
+    justify-content: flex-end;
+}

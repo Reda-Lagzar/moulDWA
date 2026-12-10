@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devenir partenaire - MOULDWA</title>
+    <link rel="stylesheet" href="style/fiche.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">
+            <span>+</span>
+            <h2>MOULDWA</h2>
+        </div>
+        <a href="../index.php">Accueil</a>
+        <a href="signup.html">Espace pharmacien</a>
+        <a href="devenir-partenaire.html">Devenir un partenaire</a>
+        <a href="login.html" class="btn">Connexion</a>
+    </nav>
+
+    <div class="formulaire">
+        <h1>Devenir partenaire</h1>
+        <p class="gris">Inscrivez votre pharmacie dans le réseau MOULDWA</p>
+
+        <p id="message" class="message"></p>
+
+        <form id="formulaire" class="carte">
+            <label>Nom de la pharmacie *</label>
+            <input type="text" name="nom_pharmacie" placeholder="Ex: Pharmacie Al Massira">
+
+            <div class="deux">
+                <div>
+                    <label>Pharmacien titulaire *</label>
+                    <input type="text" name="nom_responsable" placeholder="Ex: Dr. Amine El Idrissi">
+                </div>
+                <div>
+                    <label>Téléphone *</label>
+                    <input type="text" name="telephone" placeholder="Ex: 05 22 45 67 89">
+                </div>
+            </div>
+
+            <div class="deux">
+                <div>
+                    <label>Ville *</label>
+                    <select name="ville">
+                        <option>Casablanca</option>
+                        <option>Rabat</option>
+                        <option>Marrakech</option>
+                    </select>
+                </div>
+                <div>
+                    <label>Quartier / Secteur</label>
+                    <input type="text" name="quartier" placeholder="Ex: Maarif">
+                </div>
+            </div>
+
+            <label>Email *</label>
+            <input type="email" name="email" placeholder="contact@pharmacie.ma">
+
+            <label>Adresse complète *</label>
+            <input type="text" name="adresse" placeholder="Ex: 42 Boulevard Bir Anzarane, Quartier Maarif">
+
+            <div class="deux">
+                <div>
+                    <label>Mot de passe *</label>
+                    <input type="password" name="mot_de_passe" placeholder="6 caractères minimum">
+                </div>
+                <div>
+                    <label>Confirmer le mot de passe *</label>
+                    <input type="password" name="confirmation">
+                </div>
+            </div>
+
+            <p>Services disponibles</p>
+            <p>
+                <input type="checkbox"> Garde 24/7
+                <input type="checkbox"> Livraison à domicile
+                <input type="checkbox"> Orthopédie
+                <input type="checkbox"> Tests rapides
+            </p>
+
+            <div class="boutons">
+                <a href="../index.php" class="retour">Annuler</a>
+                <button type="submit" class="btn">Envoyer la demande</button>
+            </div>
+        </form>
+    </div>
+
+    <footer>
+        © 2026 Mouldwa. Les informations disponibles ne remplacent pas l'avis d'un professionnel de santé.
+    </footer>
+
+    <script src="js/devenir-partenaire.js"></script>
+</body>
+</html>

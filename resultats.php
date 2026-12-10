@@ -187,6 +187,9 @@ $endItem   = min($totalItems, $page * $perPage);
             <a href="public/signup.html" class="accueil-wrapper" style="text-decoration: none;">
               <div class="div">Espace pharmacien</div>
             </a>
+            <a href="public/devenir-partenaire.html" class="accueil-wrapper" style="text-decoration: none;">
+              <div class="div">Devenir partenaire</div>
+            </a>  
           </div>
         </div>
 
