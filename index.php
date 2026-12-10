@@ -41,6 +41,9 @@ $villes = $stmtVilles->fetchAll(PDO::FETCH_COLUMN);
             </a>
             <a href="public/signup.html" class="accueil-wrapper" style="text-decoration: none;">
               <div class="div">Espace pharmacien</div>
+            <a href="public/devenir-partenaire.html" class="accueil-wrapper" style="text-decoration: none;">
+              <div class="div">Devenir partenaire</div>
+                </a>
             </a>
           </div>
         </div>

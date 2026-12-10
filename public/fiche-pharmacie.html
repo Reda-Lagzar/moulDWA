@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fiche pharmacie - MOULDWA</title>
+    <link rel="stylesheet" href="style/fiche.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">
+            <span>+</span>
+            <h2>MOULDWA</h2>
+        </div>
+        <a href="../index.php">Accueil</a>
+        <a href="signup.html">Espace pharmacien</a>
+        <a href="devenir-partenaire.html">Devenir un partenaire</a>
+        <a href="login.html" class="btn">Connexion</a>
+    </nav>
+
+    <div class="contenu">
+        <a href="../resultats.php" class="retour">← Retour aux résultats</a>
+
+        <p id="message" class="message"></p>
+
+        <div id="fiche" hidden>
+            <div class="ligne">
+                <div class="carte">
+                    <div class="titre">
+                        <h1 id="nom"></h1>
+                        <span id="badge" class="badge"></span>
+                    </div>
+                    <p id="adresse"></p>
+                    <p id="telephone"></p>
+                    <p id="pharmacien"></p>
+                    <p id="horaires"></p>
+                </div>
+
+                <div class="carte">
+                    <h3>Localisation</h3>
+                    <div class="map">Carte</div>
+                </div>
+            </div>
+
+            <div class="alerte">
+                <h3>Un appel avant de vous déplacer</h3>
+                <p>Les disponibilités affichées sont illustratives. Contactez la pharmacie pour confirmer le stock, le prix et les horaires avant de vous déplacer.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        © 2026 Mouldwa. Les informations disponibles ne remplacent pas l'avis d'un professionnel de santé.
+    </footer>
+
+    <script src="js/fiche.js"></script>
+</body>
+</html>
