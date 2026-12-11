@@ -5,19 +5,32 @@
 body{background:var(--color6);color:var(--text)}
 /* ========== 2. LAYOUT + SIDEBAR ========== */
 .app{display:flex;min-height:100vh}
-.sidebar{width:250px;background:linear-gradient(180deg,#283F45,#1f3237);color:#fff;padding:30px 20px;flex-shrink:0;position:sticky;top:0;height:100vh}
-.logoo {
+.sidebar {
+    width: 235px;
+    background-color: #092d3d;
+    color: white;
+    padding: 28px 18px;
+    flex-shrink: 0;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 55px;
+}
+
+.logo {
     width: 42px;
     height: 42px;
 }
-h2 {
-    font-size: 17px;
-    letter-spacing: 1px;
-}
-.menu-title{font-size:12px;color:#B7C7C7;margin:25px 10px 12px;text-transform:uppercase;letter-spacing:1px}
-.menu a{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;padding:13px 15px;border-radius:10px;margin-bottom:6px;transition:.25s}
-.menu a:hover{background:#40575B;transform:translateX(4px)}
-.menu a.active{background:var(--color2);font-weight:600;box-shadow:0 6px 14px rgba(5,153,108,.35)}
+.brand-name{font-size:17px;font-weight:800;letter-spacing:1px;color:#fff;line-height:1.1}
+.brand-sub{font-size:9px;letter-spacing:.8px;text-transform:uppercase;color:#7FD0E0;margin-top:3px}
+.menu a{display:flex;align-items:center;gap:12px;text-decoration:none;color:#C3D3DA;padding:12px 14px;border-radius:10px;margin-bottom:8px;font-size:15px;transition:.25s}
+.menu a i{font-size:18px}
+.menu a:hover{background:rgba(255,255,255,.08);color:#fff}
+.menu a.active{background:#059F76;color:#fff;font-weight:500}
+.menu-bottom{margin-top:auto}
 .main{flex:1;min-width:0}
 .header{background:#fff;height:80px;padding:0 40px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--border)}
 .breadcrumb-txt{color:var(--muted)}.breadcrumb-txt b{color:var(--color1)}
