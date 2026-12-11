@@ -184,8 +184,8 @@ $endItem   = min($totalItems, $page * $perPage);
             <a href="index.php" class="nav" style="text-decoration: none;">
               <div class="div">Accueil</div>
             </a>
-            <a href="public/signup.html" class="accueil-wrapper" style="text-decoration: none;">
-              <div class="div">Espace pharmacien</div>
+            <a href="public/devenir-pharmacien.html" id="lien-devenir" class="accueil-wrapper" style="text-decoration: none;">
+              <div class="div">Devenir pharmacien</div>
             </a>
             <a href="public/devenir-partenaire.html" class="accueil-wrapper" style="text-decoration: none;">
               <div class="div">Devenir partenaire</div>
@@ -196,7 +196,7 @@ $endItem   = min($totalItems, $page * $perPage);
         <div class="authentification">
           <div class="connexion-wrapper">
             <div class="connexion">
-              <a href="public/login.html" class="boutton" style="text-decoration: none;">
+              <a href="public/login.html" id="lien-connexion" class="boutton" style="text-decoration: none;">
                 <div class="div-wrapper">
                   <div class="text-wrapper-2">Connexion</div>
                 </div>
@@ -542,5 +542,6 @@ $endItem   = min($totalItems, $page * $perPage);
       document.getElementById('ficheModal').setAttribute('hidden', '');
     }
   </script>
+  <script src="public/js/nav.js"></script>
 </body>
 </html>

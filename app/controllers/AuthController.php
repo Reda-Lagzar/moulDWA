@@ -3,7 +3,6 @@ require_once __DIR__ . '/../models/Utilisateur.php';
 
 class AuthController extends Controller
 {
-    // POST : email, mot_de_passe
     public function login()
     {
         $this->exigerPost();
@@ -13,7 +12,6 @@ class AuthController extends Controller
         $modele = new Utilisateur();
         $u = $modele->trouverParEmail($email);
 
-        // Même message dans les deux cas : on ne révèle pas si l'email existe
         if (!$u || !password_verify($mdp, $u['mot_de_passe'])) {
             $this->erreur('Email ou mot de passe incorrect.', 401);
         }
@@ -22,7 +20,6 @@ class AuthController extends Controller
         $this->json(['ok' => true, 'role' => $u['role'], 'nom' => $u['nom']]);
     }
 
-    // POST : nom, email, mot_de_passe, confirmation  (rôle toujours 'pharmacien')
     public function inscription()
     {
         $this->exigerPost();
@@ -52,9 +49,8 @@ class AuthController extends Controller
             $this->erreur('Cet email est déjà utilisé.', 409);
         }
 
-        // Le rôle n'est JAMAIS lu depuis le formulaire
         $modele->creer($nom, $email, $mdp, 'pharmacien', null);
-        $this->json(['ok' => true, 'message' => 'Compte créé. Vous pouvez vous connecter.'], 201);
+        $this->json(['ok' => true, 'message' => 'Compte crée. Vous pouvez vous connecter.'], 201);
     }
 
     public function logout()
@@ -63,7 +59,6 @@ class AuthController extends Controller
         $this->json(['ok' => true]);
     }
 
-    // Utilisé par les pages pour savoir qui est connecté
     public function utilisateurConnecte()
     {
         $u = Auth::utilisateur();

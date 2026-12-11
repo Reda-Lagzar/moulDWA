@@ -145,7 +145,7 @@ body {
   display: flex;
   width: 496px;
   justify-content: center;
-  gap: 110px;
+  gap: 30px;
   align-self: stretch;
   align-items: center;
   position: relative;
@@ -153,7 +153,7 @@ body {
 
 .MOULDWA-accueil .nav {
   display: flex;
-  width: 254px;
+  width: 160px;
   height: 50px;
   align-items: center;
   justify-content: center;
@@ -181,7 +181,7 @@ body {
 
 .MOULDWA-accueil .accueil-wrapper {
   display: flex;
-  width: 175px;
+  width: 220px;
   height: 50px;
   align-items: center;
   justify-content: center;
@@ -1446,6 +1446,7 @@ body {
   }
 }
 
+<<<<<<< HEAD
 .MOULDWA-accueil .navigation {
     justify-content: space-between;
     gap: 24px;
@@ -1483,3 +1484,27 @@ body {
     padding: 0;
     justify-content: flex-end;
 }
+=======
+
+/* Icône de profil (remplace le bouton Connexion quand on est connecté) */
+.MOULDWA-accueil .profil-icone {
+  display: flex;
+  width: 44px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+  background-color: #16805c;
+  border: 1px solid #0b2b3c;
+  border-radius: 50%;
+  text-decoration: none;
+}
+
+.MOULDWA-accueil .profil-icone svg {
+  width: 22px;
+  height: 22px;
+}
+
+.MOULDWA-accueil .profil-icone:hover {
+  background-color: #1a9c71;
+}
+>>>>>>> 52501a4 (Petits Changements)

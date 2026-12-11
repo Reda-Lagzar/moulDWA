@@ -15,7 +15,6 @@ a {
   color: #07996b;
 }
 
-/* Header */
 .header {
   display: flex;
   justify-content: space-between;
@@ -65,7 +64,6 @@ a {
   text-decoration: none;
 }
 
-/* Page */
 .container {
   display: flex;
   justify-content: center;
@@ -87,7 +85,6 @@ a {
   box-shadow: 0 0 8px rgba(0, 0, 0, 0.12);
 }
 
-/* Form */
 .field {
   display: flex;
   align-items: center;
@@ -144,7 +141,6 @@ button {
   text-decoration: none;
 }
 
-/* Sign up page */
 .left {
   width: 568px;
   margin-top: 76px;
@@ -220,7 +216,6 @@ button {
   margin-top: 21px;
 }
 
-/* Small screens */
 @media (max-width: 1050px) {
   .header {
     height: auto;

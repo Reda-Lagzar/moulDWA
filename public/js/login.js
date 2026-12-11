@@ -16,7 +16,7 @@ formulaire.addEventListener("submit", async (e) => {
         });
         const data = await reponse.json();
         if (reponse.ok) {
-            window.location.href = "dashboard.html";
+            window.location.href = "../index.php";
         } else {
             afficher(data.erreur);
         }

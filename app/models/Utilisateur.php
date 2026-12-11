@@ -1,5 +1,5 @@
 <?php
-// Modèle de la table utilisateur (uniquement du SQL ici).
+
 class Utilisateur extends Model
 {
     public function trouverParEmail($email)
@@ -7,7 +7,7 @@ class Utilisateur extends Model
         $st = $this->db->prepare('SELECT * FROM utilisateur WHERE email = ?');
         $st->bind_param('s', $email);
         $st->execute();
-        return $st->get_result()->fetch_assoc();   // null si introuvable
+        return $st->get_result()->fetch_assoc();  
     }
 
     public function trouverParId($id)
@@ -18,7 +18,6 @@ class Utilisateur extends Model
         return $st->get_result()->fetch_assoc();
     }
 
-    // Crée un compte (le mot de passe est haché ici). Renvoie le nouvel id.
     public function creer($nom, $email, $motDePasse, $role, $idPharmacie)
     {
         if ($role !== 'pharmacien' && $role !== 'admin') {
@@ -33,7 +32,6 @@ class Utilisateur extends Model
         return $this->db->insert_id;
     }
 
-    // Utilisé par l'admin quand une demande est acceptée
     public function lierPharmacie($idUtilisateur, $idPharmacie)
     {
         $st = $this->db->prepare('UPDATE utilisateur SET id_pharmacie = ? WHERE id_utilisateur = ?');

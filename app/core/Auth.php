@@ -1,6 +1,5 @@
 <?php
-// Gestion de la session. Variables de session communes à tout le groupe :
-// user_id, nom, role ('pharmacien' ou 'admin'), id_pharmacie
+
 class Auth
 {
     public static function connecter($u)
@@ -18,7 +17,6 @@ class Auth
         session_destroy();
     }
 
-    // Renvoie les infos de l'utilisateur connecté, ou null
     public static function utilisateur()
     {
         if (empty($_SESSION['user_id'])) {

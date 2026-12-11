@@ -12,7 +12,6 @@ body {
 }
 
 
-/* Header */
 .header {
   display: flex;
   justify-content: space-between;
@@ -61,7 +60,6 @@ body {
   text-decoration: none;
 }
 
-/* Page */
 .container {
   display: flex;
   justify-content: center;
@@ -83,7 +81,6 @@ body {
   box-shadow: 0 0 8px rgba(0, 0, 0, 0.12);
 }
 
-/* Form */
 .field {
   display: flex;
   align-items: center;
@@ -140,7 +137,6 @@ button {
   text-decoration: none;
 }
 
-/* Login page */
 .left {
   width: 575px;
   margin-top: 79px;
@@ -226,7 +222,6 @@ h2 {
   width: 18px;
 }
 
-/* Small screens */
 @media (max-width: 1050px) {
   .header {
     height: auto;
