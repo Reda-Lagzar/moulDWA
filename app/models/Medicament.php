@@ -1,8 +1,5 @@
 <?php
-/**
- * Modèle Medicament : accès à la table `medicament` (requêtes préparées PDO).
- * Le PDO doit être créé avec PDO::ERRMODE_EXCEPTION.
- */
+
 class Medicament
 {
     private PDO $pdo;
@@ -12,7 +9,7 @@ class Medicament
         $this->pdo = $pdo;
     }
 
-    /** Liste avec filtres optionnels : q (nom/substance/labo), categorie, ordonnance (0|1) */
+   
     public function liste(array $filtres = []): array
     {
         $sql = "SELECT * FROM medicament WHERE 1=1";
@@ -40,7 +37,7 @@ class Medicament
         return $st->fetchAll(PDO::FETCH_ASSOC);
     }
 
-    /** Un médicament par id (ou null) */
+    
     public function get(int $id): ?array
     {
         $st = $this->pdo->prepare("SELECT * FROM medicament WHERE id_medicament = :id");
