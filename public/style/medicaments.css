@@ -6,7 +6,7 @@ body{background:var(--color6);color:var(--text)}
 /* ========== 2. LAYOUT + SIDEBAR ========== */
 .app{display:flex;min-height:100vh}
 .sidebar{width:250px;background:linear-gradient(180deg,#283F45,#1f3237);color:#fff;padding:30px 20px;flex-shrink:0;position:sticky;top:0;height:100vh}
-.logo {
+.logoo {
     width: 42px;
     height: 42px;
 }
